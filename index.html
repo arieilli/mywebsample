@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>catphotoapp</title>
+  </head>
+ <body>
+   <h2>catphotoapp</h2>
+    <main>
+        <h3>cat photos</h3>
+    <!-- TODO: Add link to cat photo -->
+    <p>Click here to views more <a
+         href="#"
+       target="-blank" >cat photos</a></p>
+    
+    <a href="#"><img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg" alt="A relaxing cat"></a>
+    <h3>cat lists</h3>
+    <div class="lists">
+    <p>Things cats <strong>love</strong>:</p>
+    <ul>
+      <li>cat nip</li>
+      <li>laser pointer</li>
+      <li>lasagna</li>
+    </ul>
+    <img src="Pictures/Saved Pictures/lasagna.jpg" alt="Lasagna">
+    <p>Things cats <strong>hate</strong>:</p>
+    <ol> 
+      <li>flea treatment</li>
+      <li>thunder</li>
+      <li>other cat</li>
+    </ol> </div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSchxz_jLlSnuOjQTSjZclwrOUxWedcnKQLaZXLlrl2mA&s" alt="Persian cat">
+    <form action="/submit-cat-photo">
+      <label for="indoor"><input 
+        id="indoor"type="radio" 
+        name="indoor-outdoor" value="indoor"> Indoor</label>
+        <br>
+
+
+      <label for="outdoor"><input 
+        id="outdoor"type="radio" 
+        name="indoor-outdoor" value="outdoor" checked> Outdoor</label>
+       <br>
+
+       <label for="loving"><input id="loving" type="checkbox" name="personality" checked> loving</label>
+      <br>
+      
+      <label for="Lazy"><input id="lazy" type="checkbox" name="personality"> lazy</label>
+      <br>
+
+      <label for="energetic"><input id="energetic" type="checkbox" name="personality"> energetic</label>
+      <br>
+       
+      <input type="text" placeholder="cat photo URL"
+      required>
+      <br>
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+  <footer>
+    <p><small>No Copyright - <a
+      href="https://freecodecamp.org" target="_blank">freeCodeCamp</a></small>
+      </p>
+  </footer>
+ </body>
+</html>
